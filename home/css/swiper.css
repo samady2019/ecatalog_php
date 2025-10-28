@@ -1,0 +1,40 @@
+.swiper-button-next::after, .swiper-button-prev::after {
+    display: none;
+    margin: 0;
+    padding: 10px;
+}
+.swiper-button-next i,
+.swiper-button-prev i{
+    border-radius: 50%;
+    padding: 20px;
+    width: 5px;
+    height: 5px;
+    font-size: 18px;
+    background-color: white;
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #000 !important;
+    fill: black !important;
+    stroke: black !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.swiper-button-next ,
+.swiper-button-prev {
+    right: 10px;
+    padding: 30px;
+}
+/* .swiper-pagination-bullet-active {
+    background-color: #000 !important;
+} */
+.swiper-pagination-bullet-active {
+    background-color: #ccc !important;
+}
+.swiper-pagination {
+    position: absolute;
+    text-align: center;
+    transition: 300ms opacity;
+    transform: translate3d(0, 0, 0);
+    /* z-index: 10; */
+    /* top: 0 !important; */
+}
